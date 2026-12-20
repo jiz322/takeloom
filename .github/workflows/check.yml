@@ -1,0 +1,24 @@
+name: Check TakeLoom
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk
+      - run: python -m pip install -r requirements.txt
+      - run: python -X utf8 tools/doctor.py --json
+      - run: python -X utf8 -m unittest discover -s tests -v
+      - run: python -X utf8 tools/demo.py --cpu --quick
+      - run: node --check shoot/rename.js
+      - run: git diff --exit-code

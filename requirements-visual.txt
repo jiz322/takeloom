@@ -1,0 +1,5 @@
+-r requirements.txt
+av>=12
+torch>=2
+torchvision
+clip @ git+https://github.com/openai/CLIP.git

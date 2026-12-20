@@ -1,0 +1,12 @@
+{
+  "name": "main",
+  "aspect": "hv",
+  "clips": {
+    "A": "take.mp4"
+  },
+  "segments": [
+    "# Opening",
+    "A: 先看结果 /",
+    "A: 再看|过程 /"
+  ]
+}

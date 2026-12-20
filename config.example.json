@@ -1,0 +1,27 @@
+{
+  "archive": "media",
+  "projects": "projects",
+  "ffmpeg": "",
+  "ffprobe": "",
+  "encoder": "auto",
+  "fps": 30,
+  "short_edge": 720,
+  "workers": 1,
+  "font_file": "",
+  "bold_font_file": "",
+  "emoji_font_file": "",
+  "stacked_obs": true,
+  "asr_python": "",
+  "asr_device": "auto",
+  "asr_model": "paraformer-zh",
+  "vad_model": "fsmn-vad",
+  "punctuation_model": "ct-punc",
+  "hotwords": "",
+  "visual_index": false,
+  "clip_weights": "~/.cache/clip/ViT-L-14.pt",
+  "milestones": [
+    1,
+    7,
+    30
+  ]
+}

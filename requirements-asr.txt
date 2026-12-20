@@ -1,0 +1,6 @@
+-r requirements.txt
+# Install compatible torch and torchaudio builds for your machine first.
+torch>=2
+torchaudio>=2
+funasr>=1.2,<2
+pypinyin>=0.50
